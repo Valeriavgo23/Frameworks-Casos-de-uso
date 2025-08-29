@@ -1,0 +1,44 @@
+
+body{
+    background-color: lightgrey;
+}
+
+
+body h3, a{
+    padding-top: 0;
+    font-family: "Abril Fatface", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+    
+.container-fluid {
+    background-color: #06B6;
+}
+p{
+    font-family: "Reboto", sans-serif;
+}
+.container-fluido{
+    display: flex;
+    align-items: center;
+    gap:20px
+}
+
+#introduccion{
+    padding-top: 0;
+    font-family: "Abril Fatface", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+#tipos{
+    padding-top: 0;
+    font-family: "Abril Fatface", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+#texto3{
+    font-family: "Reboto", sans-serif;
+    text-align: center;
+}
+
+
+
